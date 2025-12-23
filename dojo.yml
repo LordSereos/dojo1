@@ -1,6 +1,6 @@
 id: example
 name: Example Dojo
-type:
+type: course
 award:
   emoji: 😀
 image: pwncollege/challenge-simple
